@@ -1,0 +1,22 @@
+### Image sharing support
+
+**Features:**  
+1. The image should only be accessible by the sender and receiver.
+2. Although the image will be sent to the user via server, the image can't be read by "man in the middle" and even by the server.
+
+**Proposed solution:**  
+1. Alice selects an image.  
+2. Using canvas, Alice creates small pieces of the original image.  
+3. Alice generates a random sequence encrypts and share it with Bob.  
+4. Alice sends the small pieces of the main images to Bob.  
+5. Using canvas and the secret sequence Bob stitches the pieces and see the images.  
+
+**Benefits**:  
+1. This makes the image NON-Downloadable.
+2. Screenshot can be prevented by interlacing multiple parts of the image.
+
+The server has the small fragments of the images but not aware of the order and will not be able to stitch it to create the original image. And same goes for the "man in the middle"
+
+(Limitation: doesn't work for small images)
+
+
