@@ -17,6 +17,6 @@
 
 The server has the small fragments of the images but not aware of the order and will not be able to stitch it to create the original image. And same goes for the "man in the middle"
 
-(Limitation: doesn't work for small images)
+(Limitation: doesn't work well for very small images and becomes slow for very large images)
 
 
