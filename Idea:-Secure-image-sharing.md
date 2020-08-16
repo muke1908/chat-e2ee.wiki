@@ -1,5 +1,3 @@
-### Image sharing support
-
 **Objective:**  
 1. The image should only be accessible by the sender and receiver.
 2. Although the image will be sent to the user via server, the image can't be read by "man in the middle" and even by the server.
