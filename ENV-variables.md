@@ -18,6 +18,6 @@ Create pubnub keys from [pubnub.com](pubnub.com)
 
 ---
 
-**Keys required at client side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/client/.env.sample)
-REACT_APP_PUBNUB_SUB_KEY - Create pubnub keys from [pubnub.com](pubnub.com)
-REACT_APP_CAPTCHA_KEY - SITE KEY - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
+**Keys required at client side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/client/.env.sample)  
+- REACT_APP_PUBNUB_SUB_KEY - Create pubnub keys from [pubnub.com](pubnub.com)
+- REACT_APP_CAPTCHA_KEY - SITE KEY - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
