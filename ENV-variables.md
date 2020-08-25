@@ -1,5 +1,7 @@
 ### ENV variables for Dev
 
+create `.env` file at `root` dir for server and at `./client/` for client.
+
 **Keys required at server side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/.env.sample)
 
 * GOOGLE_RECAPTCHA_SECRET - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
