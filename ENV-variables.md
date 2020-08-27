@@ -10,7 +10,8 @@ Create mongodb instance at [mongodb.com](https://www.mongodb.com/) if not set up
 * MONGO_URI
 * MONGO_DB_NAME
 ***
-Server use this variable to generate link - `CHAT_LINK_DOMAIN`, in local dev env this is the domain where `webpack-dev-server` runs the client. Which is usually https://localhost:3000  
+* CHAT_LINK_DOMAIN  
+Server uses this variable to generate link ([generateLink](https://github.com/muke1908/chat-e2ee/blob/master/backend/api/chatLink/utils/link.js)), in local dev env this is the url where `webpack-dev-server` runs the client. Which is usually https://localhost:3000  
 
 ***
 
