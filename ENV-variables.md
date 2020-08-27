@@ -19,6 +19,10 @@ Create pubnub keys from [pubnub.com](pubnub.com)
 * PUBNUB_SUB_KEY
 * PUBNUB_PUB_KEY
 
+***
+
+* IMAGE_BB_API_KEY  - Get key from https://api.imgbb.com, this is used to upload images.
+
 ---
 
 **Keys required at client side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/client/.env.sample)  
