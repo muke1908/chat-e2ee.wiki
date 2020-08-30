@@ -6,7 +6,7 @@ create `.env` file at `root` dir for server and at `./client/` for client.
 
 * GOOGLE_RECAPTCHA_SECRET - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
 ***
-Create mongodb instance at [mongodb.com](https://www.mongodb.com/) if not set up locally.
+Create mongodb instance at [mongodb.com](https://www.mongodb.com/) or [clever-cloud](https://www.clever-cloud.com/en/) for free.
 * MONGO_URI
 * MONGO_DB_NAME
 ***
