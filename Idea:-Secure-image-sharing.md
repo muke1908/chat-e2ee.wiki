@@ -16,4 +16,6 @@ The server has the small fragments of the images but not aware of the order and 
 
 (Limitation: doesn't work well for very small images and becomes slow for very large images)
 
+---
+
 Iteration 1: https://github.com/muke1908/chat-e2ee/projects/5
