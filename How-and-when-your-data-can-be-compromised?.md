@@ -8,3 +8,12 @@ Not completely but up-to certain extent, only if any of your device is compromis
 
 **Is there anything that can be implemented in application level to keep end nodes unidentifiable / hidden ?**  
 Yes, although the anonymity is dependent on no of node present in the network. The idea is to send the packet to every connected node but can be decrypted by only recipient. In this way, packet analysis will lead you to all connected node, hence the particular user can't be identified.
+
+Example: 
+1. In network 4 users `a`,`b`,`c`,`d` are connected.  
+2. `a` sends a message to `b`.
+3. The server takes the encrypted message from a and send it to `b`, `c`, `d`.
+4. As only `b` has the right key, only `b` can read the message. 
+
+So, in this case, the network packet analysis of `a` will lead to `b`, `c`, `d`. Considering the large no of connected node, it'll be impossible to identify the end user.
+
