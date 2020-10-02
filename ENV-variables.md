@@ -1,10 +1,9 @@
 ### ENV variables for Dev
 
-create `.env` file at `root` dir for server and at `./client/` for client.
+create `.env` file at `root` dir for server.
 
 **Keys required at server side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/.env.sample)
 
-* GOOGLE_RECAPTCHA_SECRET - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
 ***
 Create mongodb instance at [mongodb.com](https://www.mongodb.com/) or [clever-cloud](https://www.clever-cloud.com/en/) for free.
 * MONGO_URI
@@ -17,8 +16,3 @@ Server uses this variable to generate link ([generateLink](https://github.com/mu
 ***
 
 * IMAGE_BB_API_KEY  - Get key from https://api.imgbb.com, this is used to upload images.
-
----
-
-**Keys required at client side:** [.env.sample](https://github.com/muke1908/chat-e2ee/blob/master/client/.env.sample)  
-- REACT_APP_CAPTCHA_KEY - SITE KEY - [Read more](https://github.com/muke1908/chat-e2ee/wiki/Captcha)
