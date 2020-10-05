@@ -1,4 +1,4 @@
-End to end encryption ensures that once the encrypted data leaves our device can be read by anyone else other than the recipient, considering the private/public keys are not comprised.
+End to end encryption ensures that once the encrypted data leaves our device can not be read by anyone else other than the recipient, considering the private/public keys are not comprised.
 
 **What happens if your device is compromised?**  
 The encrypted data, required keys stay in your RAM i.e. short lived. If your device is compromised (stolen, cloned etc.), one can retrieve keys (with forensic tool and enough technical skills) and decrypt the data and read messages in plain text. However in this case, the other user's identity is still unknown. But is it possible to know that as well? - Somewhat.
